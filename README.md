@@ -10,7 +10,7 @@ I use both GitHub and GitLab for work/fun, but I've opted not to port private co
 
 Current stack + technologies:
 - ☕: Node.js, React, Next.js, Babel, ES6, Jest
-- 🐍: Python >=3.9, pytest, connexion, Flask, Django, DRF, FastAPI
+- 🐍: Python, pytest, connexion, Flask, Django, DRF, FastAPI
 - 🗃️: PostgreSQL, ~Firebase~
 - 🛠️: Docker, Poetry, Yarn, GitLab
 - 🌐: OAS3, OAuth, JWT
@@ -19,7 +19,6 @@ Main side project: [derek](https://github.com/benjaminwoods/derek)
 
 I'm currently learning:
 - Rust
-- ~Nim~
 
 You can reach me on here, or on:
 - 🐘: `@soya@mastodon.online`
