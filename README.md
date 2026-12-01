@@ -9,10 +9,10 @@ Currently working at [IQGeo](https://iqgeo.com).
 I use both GitHub and GitLab for work/fun, but I've opted not to port private commits from other git providers (GitLab, Bitbucket, etc.) to boost my GitHub stats. If you are at all interested in porting private commits from GitLab to GitHub, I would point you in the direction of [this lovely Go project](https://github.com/alexandear/import-gitlab-commits) from [@alexandear](https://github.com/alexandear).
 
 Current stack + technologies:
-- ☕: Node.js, React, Next.js, Babel, ES6, Jest
-- 🐍: Python, pytest, connexion, Flask, Django, DRF, FastAPI
-- 🗃️: PostgreSQL, ~Firebase~
-- 🛠️: Docker, Poetry, Yarn, GitLab
+- ☕: Node.js, React, Jest
+- 🐍: Python, FastAPI, Django, DRF, pytest
+- 🗃️: PostgreSQL, _a little bit of MongoDB_
+- 🛠️: Docker, Poetry, Yarn, GitHub
 - 🌐: OAS3, OAuth, JWT
 
 Main side project: [derek](https://github.com/benjaminwoods/derek)
