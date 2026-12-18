@@ -4,8 +4,6 @@ I’m Ben (@benjaminwoods).
 
 My bread-and-butter is Python, although I write quite a lot in JS/TS these days.
 
-Currently working at [IQGeo](https://iqgeo.com).
-
 I use both GitHub and GitLab for work/fun, but I've opted not to port private commits from other git providers (GitLab, Bitbucket, etc.) to boost my GitHub stats. If you are at all interested in porting private commits from GitLab to GitHub, I would point you in the direction of [this lovely Go project](https://github.com/alexandear/import-gitlab-commits) from [@alexandear](https://github.com/alexandear).
 
 Current stack + technologies:
@@ -14,8 +12,6 @@ Current stack + technologies:
 - 🗃️: PostgreSQL, _a little bit of MongoDB_
 - 🛠️: Docker, Poetry, Yarn, GitHub
 - 🌐: OAS3, OAuth, JWT
-
-Main side project: [derek](https://github.com/benjaminwoods/derek)
 
 I'm currently learning:
 - Rust
